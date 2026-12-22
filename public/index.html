@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Roman Kaptar, web developer from Ukraine. Websites that work well on any screen.">
+  <meta name="theme-color" content="#050508">
+  <meta property="og:title" content="Roman Kaptar, web developer">
+  <meta property="og:description" content="Websites that work well on any screen.">
+  <title data-i18n="title">Roman Kaptar | Web Developer</title>
+  <link rel="icon" href="image/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Unbounded:wght@400&family=Onest:wght@400..600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#projects" data-i18n="skip">Skip to projects</a>
+
+  <div class="page">
+    <div class="lang" role="group" aria-label="Language / Мова">
+      <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-language="uk" lang="uk" aria-label="Українська" aria-pressed="false">UA</button>
+    </div>
+
+    <header class="intro">
+      <canvas class="light" aria-hidden="true"></canvas>
+      <div class="intro__text">
+        <h1 data-i18n="name">Roman Kaptar</h1>
+        <p data-i18n="role">Frontend Web Developer</p>
+      </div>
+      <nav class="nav" aria-label="Main navigation" data-i18n-aria-label="navLabel">
+        <a href="#projects" data-i18n="projects">Projects</a>
+        <a href="#about" data-i18n="about">About</a>
+        <a href="#contact" data-i18n="contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="projects">
+        <h2 data-i18n="projects">Projects</h2>
+        <div class="projects">
+
+          <article class="project" data-tint="#7a2fd6">
+            <img src="image/radio.webp" width="960" height="600" alt="Radio Kevin: a turntable and a list of countries" data-i18n-alt="radioAlt">
+            <div>
+              <h3>Radio Kevin</h3>
+              <p data-i18n="radioText">
+                Online radio for European stations. Pick a country, listen to its most popular
+                stations, and the interface switches to its language.
+              </p>
+              <p class="meta">2026, JavaScript, Node.js, Radio Browser API</p>
+              <p class="links">
+                <a href="https://github.com/RomanKaptarUA/radioprog" target="_blank" rel="noopener" data-i18n="code">View code</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="project" data-tint="#b5341f">
+            <img src="image/pizza.webp" width="960" height="600" alt="Forno pizzeria: a pizza by the fire and the headline Pizza with a little character" data-i18n-alt="pizzaAlt">
+            <div>
+              <h3 data-i18n="pizzaName">Forno pizzeria</h3>
+              <p data-i18n="pizzaText">
+                Demo website for an Italian pizzeria: menu with filters, combo deals, a cart and
+                an order form, in English and Ukrainian.
+              </p>
+              <p class="meta">2026, JavaScript, Node.js, CSS</p>
+              <p class="links">
+                <a href="https://github.com/RomanKaptarUA/pizzarestourantinukraine" target="_blank" rel="noopener" data-i18n="code">View code</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="project" data-tint="#c4590c">
+            <img src="image/english.webp" width="960" height="600" alt="Hellish English: the landing page of a language school" data-i18n-alt="englishAlt">
+            <div>
+              <h3>Hellish English</h3>
+              <p data-i18n="englishText">
+                Landing page for an English language school with the study programme, training
+                options and a mobile menu. Made in a team.
+              </p>
+              <p class="meta">2024, HTML, SCSS, JavaScript</p>
+              <p class="links">
+                <a href="https://yul1apedchenko.github.io/Hellish-English/" target="_blank" rel="noopener" data-i18n="site">Open website</a>
+                <a href="https://github.com/Yul1aPedchenko/Hellish-English" target="_blank" rel="noopener" data-i18n="code">View code</a>
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section id="about">
+        <h2 data-i18n="about">About</h2>
+        <div class="about">
+          <img src="image/roman.webp" width="360" height="360" alt="Roman Kaptar" data-i18n-alt="name">
+          <div>
+            <p data-i18n="aboutText">
+              I started coding in 2023 and studied frontend development at GoITeens. In team projects
+              there I built headers, theme switchers and styled components. Outside of coding,
+              I love riding my bicycle and travelling.
+            </p>
+            <p class="meta" data-i18n="skills">
+              HTML5, CSS3, SCSS, JavaScript, Node.js, responsive design, Git and GitHub, teamwork
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2 data-i18n="contact">Contact</h2>
+        <p data-i18n="contactText">Have a project or an offer? I'd be happy to hear from you.</p>
+        <a class="mail" href="mailto:romankaptar82@gmail.com">romankaptar82@gmail.com</a>
+        <p class="links">
+          <button id="copy-mail" type="button" data-i18n="copy">Copy email</button>
+          <a href="https://t.me/Roman_Kptr" target="_blank" rel="noopener">Telegram</a>
+          <a href="https://www.instagram.com/romankptar/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://github.com/RomanKaptarUA" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </section>
+    </main>
+  </div>
+
+  <script src="light.js"></script>
+  <script src="i18n.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
